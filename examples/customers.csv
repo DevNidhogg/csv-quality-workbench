@@ -1,0 +1,7 @@
+Customer,Region,Amount,Date
+Ana,North,120.50,2026-01-10
+Bruno,South,75,2026-01-11
+Ana,North,120.50,2026-01-10
+Carla, East ,210,2026-01-12
+Diego,,92,2026-01-13
+Eva,West,invalid,2026-01-14
